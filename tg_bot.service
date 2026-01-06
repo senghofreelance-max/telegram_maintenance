@@ -1,0 +1,13 @@
+[Unit]
+Description=Telegram Maintenance Bot
+After=network.target
+
+[Service]
+User=your_user
+WorkingDirectory=/home/your_user/bot/
+ExecStart=/usr/bin/python3 /home/your_user/bot/main.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target
